@@ -8,6 +8,7 @@
 - Health Economics
 - Climate Economics
 - International Finance 
+- Development Economics
 
 # Global Health 
 - Mental health
